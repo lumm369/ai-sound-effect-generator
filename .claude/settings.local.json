@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sw_vers)",
+      "Bash(timeout 15s npm run dev)",
+      "Bash(gtimeout 15s npm run dev)",
+      "Bash(npm run dev:*)",
+      "Bash(pkill:*)",
+      "Bash(rm:*)"
+    ],
+    "deny": []
+  }
+}
